@@ -766,10 +766,15 @@
       "uniques": 83
     },
     "2026-11-23": {
-      "page_views": 22,
-      "requests": 80,
-      "uniques": 41
+      "page_views": 44,
+      "requests": 298,
+      "uniques": 61
+    },
+    "2026-11-24": {
+      "page_views": 43,
+      "requests": 1136,
+      "uniques": 79
     }
   },
-  "last_sync": "2026-11-23T17:59:06Z"
+  "last_sync": "2026-11-24T17:37:06Z"
 }
