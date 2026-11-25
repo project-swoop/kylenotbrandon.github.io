@@ -771,10 +771,15 @@
       "uniques": 61
     },
     "2026-11-24": {
-      "page_views": 43,
-      "requests": 1136,
-      "uniques": 79
+      "page_views": 56,
+      "requests": 1173,
+      "uniques": 103
+    },
+    "2026-11-25": {
+      "page_views": 115,
+      "requests": 1366,
+      "uniques": 110
     }
   },
-  "last_sync": "2026-11-24T17:37:06Z"
+  "last_sync": "2026-11-25T17:07:57Z"
 }
