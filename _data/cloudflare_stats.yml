@@ -1,7 +1,7 @@
 # Auto-updated by .github/workflows/update-traffic.yml (Cloudflare GraphQL)
 # all_time_page_views sums daily page-view totals recorded since this workflow was enabled.
 # last_7_days_visitors sums daily unique-visitor counts for the rolling 7-day window.
-all_time_page_views: 14662
-last_7_days_visitors: 611
-last_7_days_page_views: 460
-last_updated: "2026-11-28T15:27:08Z"
+all_time_page_views: 14753
+last_7_days_visitors: 594
+last_7_days_page_views: 486
+last_updated: "2026-11-29T15:28:51Z"
