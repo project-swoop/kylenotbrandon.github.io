@@ -801,10 +801,20 @@
       "uniques": 90
     },
     "2026-11-30": {
-      "page_views": 32,
-      "requests": 1972,
-      "uniques": 42
+      "page_views": 68,
+      "requests": 2128,
+      "uniques": 57
+    },
+    "2026-12-01": {
+      "page_views": 50,
+      "requests": 1992,
+      "uniques": 79
+    },
+    "2026-12-02": {
+      "page_views": 0,
+      "requests": 12,
+      "uniques": 12
     }
   },
-  "last_sync": "2026-11-30T19:02:50Z"
+  "last_sync": "2026-12-02T02:13:20Z"
 }
