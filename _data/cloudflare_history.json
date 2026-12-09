@@ -841,10 +841,15 @@
       "uniques": 60
     },
     "2026-12-08": {
-      "page_views": 69,
-      "requests": 230,
-      "uniques": 30
+      "page_views": 87,
+      "requests": 492,
+      "uniques": 68
+    },
+    "2026-12-09": {
+      "page_views": 33,
+      "requests": 312,
+      "uniques": 81
     }
   },
-  "last_sync": "2026-12-08T18:13:58Z"
+  "last_sync": "2026-12-09T20:47:40Z"
 }
