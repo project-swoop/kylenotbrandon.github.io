@@ -881,10 +881,15 @@
       "uniques": 159
     },
     "2026-12-16": {
-      "page_views": 53,
-      "requests": 1082,
-      "uniques": 68
+      "page_views": 75,
+      "requests": 2231,
+      "uniques": 87
+    },
+    "2026-12-17": {
+      "page_views": 21,
+      "requests": 329,
+      "uniques": 34
     }
   },
-  "last_sync": "2026-12-16T17:08:07Z"
+  "last_sync": "2026-12-17T12:55:55Z"
 }
