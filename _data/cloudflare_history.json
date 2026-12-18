@@ -886,10 +886,15 @@
       "uniques": 87
     },
     "2026-12-17": {
-      "page_views": 21,
-      "requests": 329,
-      "uniques": 34
+      "page_views": 32,
+      "requests": 2071,
+      "uniques": 60
+    },
+    "2026-12-18": {
+      "page_views": 31,
+      "requests": 735,
+      "uniques": 62
     }
   },
-  "last_sync": "2026-12-17T12:55:55Z"
+  "last_sync": "2026-12-18T12:36:50Z"
 }
