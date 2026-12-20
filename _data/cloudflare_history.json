@@ -896,10 +896,15 @@
       "uniques": 113
     },
     "2026-12-19": {
-      "page_views": 24,
-      "requests": 79,
-      "uniques": 31
+      "page_views": 63,
+      "requests": 1450,
+      "uniques": 85
+    },
+    "2026-12-20": {
+      "page_views": 84,
+      "requests": 406,
+      "uniques": 46
     }
   },
-  "last_sync": "2026-12-19T11:57:08Z"
+  "last_sync": "2026-12-20T12:05:35Z"
 }
