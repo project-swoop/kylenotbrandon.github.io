@@ -901,10 +901,15 @@
       "uniques": 85
     },
     "2026-12-20": {
-      "page_views": 84,
-      "requests": 406,
-      "uniques": 46
+      "page_views": 127,
+      "requests": 750,
+      "uniques": 84
+    },
+    "2026-12-21": {
+      "page_views": 32,
+      "requests": 259,
+      "uniques": 42
     }
   },
-  "last_sync": "2026-12-20T12:05:35Z"
+  "last_sync": "2026-12-21T15:03:55Z"
 }
