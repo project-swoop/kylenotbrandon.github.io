@@ -911,10 +911,15 @@
       "uniques": 73
     },
     "2026-12-22": {
-      "page_views": 68,
-      "requests": 381,
-      "uniques": 56
+      "page_views": 99,
+      "requests": 904,
+      "uniques": 107
+    },
+    "2026-12-23": {
+      "page_views": 32,
+      "requests": 805,
+      "uniques": 33
     }
   },
-  "last_sync": "2026-12-22T13:54:40Z"
+  "last_sync": "2026-12-23T13:40:22Z"
 }
