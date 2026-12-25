@@ -921,10 +921,15 @@
       "uniques": 56
     },
     "2026-12-24": {
-      "page_views": 38,
-      "requests": 179,
-      "uniques": 38
+      "page_views": 73,
+      "requests": 420,
+      "uniques": 91
+    },
+    "2026-12-25": {
+      "page_views": 11,
+      "requests": 58,
+      "uniques": 29
     }
   },
-  "last_sync": "2026-12-24T13:45:29Z"
+  "last_sync": "2026-12-25T13:39:01Z"
 }
