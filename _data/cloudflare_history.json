@@ -951,10 +951,15 @@
       "uniques": 94
     },
     "2026-12-30": {
-      "page_views": 32,
-      "requests": 106,
-      "uniques": 29
+      "page_views": 70,
+      "requests": 413,
+      "uniques": 66
+    },
+    "2026-12-31": {
+      "page_views": 43,
+      "requests": 156,
+      "uniques": 41
     }
   },
-  "last_sync": "2026-12-30T14:12:58Z"
+  "last_sync": "2026-12-31T14:26:13Z"
 }
