@@ -961,10 +961,15 @@
       "uniques": 80
     },
     "2027-01-01": {
+      "page_views": 70,
+      "requests": 294,
+      "uniques": 92
+    },
+    "2027-01-02": {
       "page_views": 34,
-      "requests": 156,
-      "uniques": 50
+      "requests": 123,
+      "uniques": 38
     }
   },
-  "last_sync": "2027-01-01T14:53:22Z"
+  "last_sync": "2027-01-02T13:36:10Z"
 }
